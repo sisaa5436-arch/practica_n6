@@ -4,6 +4,13 @@ import modelo.RegistroDocente;
 
 public class VistaConsola {
 
+    public void mostrarErrorCantidad(int maximo) {
+        System.err.println("Ingrese un único número entero de docentes entre 1 y " + maximo + ".");
+    }
+
+    public void mostrarFin(int cantidad) {
+        System.out.println("Simulación finalizada. Docentes procesados: " + cantidad);
+    }
 
     public synchronized void imprimirTablaDocente(RegistroDocente registro) {
         double[][] matriz = registro.getMatrizNotas();
