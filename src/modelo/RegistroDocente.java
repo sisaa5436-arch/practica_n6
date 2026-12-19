@@ -8,6 +8,10 @@ public class RegistroDocente {
     public static final int COL_ESTADO = 11;
     public static final int NUM_COLUMNAS = 12;
 
+    public static final int APROBADO = 1;
+    public static final int SUSPENSO = 2;
+    public static final int REPROBADO = 3;
+
     private int idDocente;
     private double[][] matrizNotas; // [30][12]
     private double promedioTotal;
